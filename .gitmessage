@@ -1,0 +1,27 @@
+# Commit message template
+#
+# Format:
+#   <type>(<scope>): <summary>
+#
+# Types:
+#   feat      new capability
+#   fix       bug fix
+#   docs      documentation only
+#   test      tests only
+#   refactor  internal change
+#   chore     maintenance
+#
+# Scopes:
+#   cli, hooks, docs, tests, config, template
+#
+# Rules:
+#   - use an imperative summary, lowercase after the colon
+#   - keep the subject at or below 72 characters
+#   - do not end the subject with a period
+#   - explain the reason in the body when behavior changes
+#
+# Body:
+#
+#
+# Footer:
+#
