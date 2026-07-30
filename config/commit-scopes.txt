@@ -1,0 +1,9 @@
+# One scope per line. Blank lines and comments are ignored.
+cli
+hooks
+docs
+tests
+config
+template
+install
+checker
